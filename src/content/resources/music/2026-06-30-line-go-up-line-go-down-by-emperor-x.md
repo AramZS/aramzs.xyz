@@ -1,7 +1,7 @@
 ---
 creator: Aram Zucker-Scharff
 date: '2026-06-30T21:25:16.000Z'
-description: An old-time protest song for a new age, with an extra helping of new style
+description: 'An old-time protest song for a new age, with an extra helping of new style'
 isBasedOn: 'https://songobsessed.com/songs/line-go-up-line-go-down-by-emperor-x/'
 isoDate: '2026-06-30T21:25:16.000Z'
 slug: 2026-06-30-line-go-up-line-go-down-by-emperor-x
