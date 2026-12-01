@@ -1,0 +1,39 @@
+---
+author: Aletha Adu
+cover_image: >-
+  https://i.guim.co.uk/img/media/0ecc0667f4b34e0f9b24723f88157468b9b821c8/545_0_9080_7264/master/9080.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=c3bdebf1472eebc5e335f7314ee01b0b
+date: '2026-12-01T01:26:31.129Z'
+dateFolder: 2026/11/30
+description: >-
+  Exclusive: Ministry of Justice rejects call to extend ‘positions of trust’
+  rules to employers and managers
+isBasedOn: >-
+  https://www.theguardian.com/uk-news/2026/nov/30/uk-ministers-reject-ban-bosses-sex-with-young-staff?CMP=bsky_gu
+link: >-
+  https://www.theguardian.com/uk-news/2026/nov/30/uk-ministers-reject-ban-bosses-sex-with-young-staff?CMP=bsky_gu
+slug: >-
+  2026-11-30-httpswwwtheguardiancomuk-news2026nov30uk-ministers-reject-ban-bosses-sex-with-young-staffcmpbskygu
+tags:
+  - uk
+title: UK ministers rule out ban on bosses having sex with staff aged 16 and 17
+---
+<figure><picture><source media="(min-width: 980px) and (-webkit-min-device-pixel-ratio: 1.25), (min-width: 980px) and (min-resolution: 120dpi)" srcset="https://i.guim.co.uk/img/media/0ecc0667f4b34e0f9b24723f88157468b9b821c8/185_1183_7601_6081/master/7601.jpg?width=620&amp;dpr=2&amp;s=none&amp;crop=none"/><source media="(min-width: 980px)" srcset="https://i.guim.co.uk/img/media/0ecc0667f4b34e0f9b24723f88157468b9b821c8/185_1183_7601_6081/master/7601.jpg?width=620&amp;dpr=1&amp;s=none&amp;crop=none"/><source media="(min-width: 740px) and (-webkit-min-device-pixel-ratio: 1.25), (min-width: 740px) and (min-resolution: 120dpi)" srcset="https://i.guim.co.uk/img/media/0ecc0667f4b34e0f9b24723f88157468b9b821c8/185_1183_7601_6081/master/7601.jpg?width=700&amp;dpr=2&amp;s=none&amp;crop=none"/><source media="(min-width: 740px)" srcset="https://i.guim.co.uk/img/media/0ecc0667f4b34e0f9b24723f88157468b9b821c8/185_1183_7601_6081/master/7601.jpg?width=700&amp;dpr=1&amp;s=none&amp;crop=none"/><source media="(min-width: 660px) and (-webkit-min-device-pixel-ratio: 1.25), (min-width: 660px) and (min-resolution: 120dpi)" srcset="https://i.guim.co.uk/img/media/0ecc0667f4b34e0f9b24723f88157468b9b821c8/185_1183_7601_6081/master/7601.jpg?width=620&amp;dpr=2&amp;s=none&amp;crop=none"/><source media="(min-width: 660px)" srcset="https://i.guim.co.uk/img/media/0ecc0667f4b34e0f9b24723f88157468b9b821c8/185_1183_7601_6081/master/7601.jpg?width=620&amp;dpr=1&amp;s=none&amp;crop=none"/><source media="(min-width: 480px) and (-webkit-min-device-pixel-ratio: 1.25), (min-width: 480px) and (min-resolution: 120dpi)" srcset="https://i.guim.co.uk/img/media/0ecc0667f4b34e0f9b24723f88157468b9b821c8/185_1183_7601_6081/master/7601.jpg?width=645&amp;dpr=2&amp;s=none&amp;crop=none"/><source media="(min-width: 480px)" srcset="https://i.guim.co.uk/img/media/0ecc0667f4b34e0f9b24723f88157468b9b821c8/185_1183_7601_6081/master/7601.jpg?width=645&amp;dpr=1&amp;s=none&amp;crop=none"/><source media="(min-width: 320px) and (-webkit-min-device-pixel-ratio: 1.25), (min-width: 320px) and (min-resolution: 120dpi)" srcset="https://i.guim.co.uk/img/media/0ecc0667f4b34e0f9b24723f88157468b9b821c8/185_1183_7601_6081/master/7601.jpg?width=465&amp;dpr=2&amp;s=none&amp;crop=none"/><source media="(min-width: 320px)" srcset="https://i.guim.co.uk/img/media/0ecc0667f4b34e0f9b24723f88157468b9b821c8/185_1183_7601_6081/master/7601.jpg?width=465&amp;dpr=1&amp;s=none&amp;crop=none"/><img alt="A suited Darren Jones sits on a garden bench with autumn foliage in the background" src="https://i.guim.co.uk/img/media/0ecc0667f4b34e0f9b24723f88157468b9b821c8/185_1183_7601_6081/master/7601.jpg?width=465&amp;dpr=1&amp;s=none&amp;crop=none"/></picture><figcaption data-spacefinder-role="inline">Labour MP Darren Jones says it is incoherent to exclude employers from rules that extend to sports coaches. Photograph: Linda Nylind/The Guardian</figcaption></figure>
+<h2 data-gu-name="standfirst">Exclusive: Ministry of Justice rejects call to extend ‘positions of trust’ rules to employers and managers</h2>
+<p>A call for a ban on employers and managers having sex with staff aged 16 or 17 has been rejected by the government.</p>
+<p>Darren Jones, who served as Keir Starmer’s chief secretary, wants ministers to use secondary legislation to protect young staff from exploitation at work.</p>
+<p>The Labour MP said the government’s argument against extending “positions of trust” laws to bosses was “incoherent”.</p>
+<p>His intervention follows the government saying it would consider whether to introduce a staggered age of consent. But ministers have not yet committed to change the age – even though Andy Burnham has said “it’s time to have a conversation”.</p>
+<p>Letters sent out in September and October and seen by the Guardian show that the Ministry of Justice (MoJ) has rejected adding employers to the rules on positions of trust.</p>
+<p>The age of consent is 16 in England and Wales but adults in legally defined positions of trust can commit an offence by having sex with a 16- or 17-year-old under their authority, even if the young person agrees.</p>
+<p>The rules, which cover roles in education and care, were extended in 2022 to adults who regularly teach, coach, supervise, instruct or train young people in sport or religion.</p>
+<p>Jones said: “I don’t understand how ministers can think that religious leaders and sport coaches have more power over young people than employers or managers? It’s an incoherent argument that fails to protect victims.”</p>
+<p>He called for a change in the law after a constituent told him she had been sexually assaulted by her manager while working a weekend job as a teenager. According to Jones, she said the manager also had sex with other girls working at the business and that there was pressure to do so.</p>
+<p>Jones said: “I welcome the government’s intention to review the age of consent laws, but my constituent’s case shows there are quick and easy steps that can be taken now to protect young people from older managers and employers abusing their positions of power at work.”</p>
+<p>Jones says ministers could immediately use existing powers to extend the list of positions covered by the law.</p>
+<p>The victims minister, Alex Davies-Jones, said in a letter on 1 September that the government had “no plans to include employers or celebrities as positions of trust” describing such a change as “inappropriate”. She said the offences were intended to cover relationships involving “dependency and vulnerability, not simply some influence over a young person”.</p>
+<figure data-spacefinder-role="inline" data-spacefinder-type="model.dotcomrendering.pageElements.NewsletterSignupBlockElement"></figure>
+<p>After Jones challenged this stance, the MoJ replied in a second letter on 2 October.</p>
+<p>It said: “An individual employer may happen to have a significant influence over a young person because that employer provides particular support to help them with their future career. However, that is as a result of the circumstances of a particular relationship rather than the nature of the role of being an employer.”</p>
+<p>The MoJ argued that sport and religious roles involved “very high levels of trust, influence, power and authority”. But it invited Jones to submit more evidence, adding: “If you have evidence of how such a combination of factors exists for other roles, including certain employer roles, please do share it with the Ministry of Justice.”</p>
+<p>Davies-Jones said prosecutors would consider whether a person had been free to consent: “This includes consideration of whether the complainant was in a position to make the choice freely and was not constrained in any way.”</p>
+<p>But Jones said: “I hope ministers will change their mind and bring forward the required changes to the law that I and my constituent are calling for.”</p>
