@@ -1,0 +1,29 @@
+---
+author: Aftermath
+cover_image: >-
+  https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/11/Untitled-2--2-.webp
+date: '2026-12-01T18:31:22.246Z'
+dateFolder: 2026/12/01
+description: >-
+  'Though we're cancelling the upcoming February edition of Steam Next Fest, we
+  think doing so will help ensure future editions of Next Fest are even better'
+isBasedOn: 'https://aftermath.site/valve-cancel-next-fest-steam/'
+link: 'https://aftermath.site/valve-cancel-next-fest-steam/'
+slug: 2026-12-01-httpsaftermathsitevalve-cancel-next-fest-steam
+tags:
+  - gaming
+title: >-
+  Valve Cancels February's Steam Next Fest, Citing Submission Delays And
+  Discoverability Issues
+---
+<figure><picture> <source sizes="(max-width: 1023px) 90vw, 1200px" srcset="https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w320/format/webp/2026/11/Untitled-2--2-.webp 320w, https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w640/format/webp/2026/11/Untitled-2--2-.webp 600w, https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w960/format/webp/2026/11/Untitled-2--2-.webp 960w, https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1280/format/webp/2026/11/Untitled-2--2-.webp 1200w" type="image/webp"/> <img alt="Valve Cancels February's Steam Next Fest, Citing Submission Delays And Discoverability Issues" sizes="(max-width: 1023px) 90vw, 1200px" src="https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w30/2026/11/Untitled-2--2-.webp" srcset="https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w320/format/webp/2026/11/Untitled-2--2-.webp 320w, https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w640/format/webp/2026/11/Untitled-2--2-.webp 640w, https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w960/format/webp/2026/11/Untitled-2--2-.webp 960w, https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1280/format/webp/2026/11/Untitled-2--2-.webp 1280w"/> </picture></figure>
+<p>Valve<a href="https://steamcommunity.com/groups/steamworks/announcements/detail/696530069632320392?utm_source=SteamDB"> <u>announced</u></a> Monday that the next Steam Next Fest, due to take place in February 2027, has been cancelled as the company tries to manage the steep increase in the number of games, demos and DLC released during one of the platform's bigger events.</p>
+<figure><a href="https://aftermath.site/valve-pc-gaming-ai-slop-steam/"><img alt="" src="https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/icon/favicon4-a6d766df-b318-473f-b3f5-90be0d8919b2.png"/>AftermathLuke Plunkett<img alt="" src="https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/thumbnail/Untitled-2-7597c5a9-1a4e-481c-b796-9df4f9d451ff.jpg"/></a></figure>
+<p>The decision comes after Valve says it has run into three separate problems, which are:</p>
+<blockquote>The recent substantial increase in games and their associated content (like demos and DLCs) shipping on Steam has led to significant delays in our review process. These delays only gets worse in the lead up to Next Fest due to the volume of demos seeking review in time to participate.</blockquote>
+<blockquote>The increase in games participating in Next Fest means we have to rework some aspects of how the fest works and how we merchandise games in order to present the best possible event to players.</blockquote>
+<blockquote>A significant influx in new partner signups via Steam Direct are waiting longer than normal to complete the onboarding process. We’ll have more to share in the coming weeks about improvements to that specific process.</blockquote>
+<p>Because of this, and in the interests of ensuring Steam can "continue to be a place where developers can thrive and find their audience, and where players can easily find games they'll love", not only has the February Next Fest been cancelled, but Valve can't guarantee when the next one will actually run, only saying that "we're looking forward to hosting another Next Fest as soon as we can get as many improvements in place as possible, and it's our goal to be ready with those in time for the June fest."</p>
+<p>There were over 8000 game demos released during the last Next Fest, which was more than double the number from February 2026, and <a href="https://kotaku.com/steam-next-fest-has-become-a-massive-disaster-and-a-grim-look-at-the-future-2000748008?ref=aftermath.site"><u><em>triple </em>the number</u></a> from October 2024. That's simply too much content being released onto a single shopfront, and while it's nice to see Valve finally start to take some action over issues that have been plaguing the platform for months, the company's pledged response doesn't exactly fill me with confidence.</p>
+<p>To make things faster for developers, Valve says they're streamlining the backend process and hiring more staff, while on the player side there are a range of improvements that basically boil down to promising a better discoverability experience, using terms like "optimizing for a more personalized experience" and "further development of exploration tools to help players drill down into their favorite genres and themes".</p>
+<p>Which, like, will help in some respects I guess, but the problem here is that there are simply too many games for the number of people buying them, the space available on the shopfront and the amount of free time the userbase has. Changing which games you see and how fast they appear isn't going to fix that, it's just going to shuffle some deckchairs around a little.</p>
