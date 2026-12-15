@@ -1,0 +1,32 @@
+---
+author: Kenneth Shepard
+cover_image: >-
+  https://kotaku.com/app/uploads/2026/05/bafkreig4oxwkkgy2ozoruyrmqfeefge7hxamf3qd77vgy5jjoodbkhgtha.jpg
+date: '2026-12-14T23:36:33.453Z'
+dateFolder: 2026/12/14
+description: >-
+  The iZombie and Carrie actor says that he feels TV and film’s audience is
+  ‘more forward thinking’
+isBasedOn: >-
+  https://kotaku.com/saros-rahul-kohli-game-awards-best-performance-racist-controversy-2001008562
+link: >-
+  https://kotaku.com/saros-rahul-kohli-game-awards-best-performance-racist-controversy-2001008562
+slug: >-
+  2026-12-14-httpskotakucomsaros-rahul-kohli-game-awards-best-performance-racist-controversy-2001008562
+tags:
+  - gaming
+  - racism
+title: >-
+  Rahul Kohli Says Saros’ Backlash May Have Soured Him On Acting In Games: ‘I
+  Don’t Like The Community, Sorry’
+---
+<figure id="attachment_featured"><img alt="" sizes="(max-width: 639px) 100vw, (max-width: 1023px) calc(100vw - 2rem), (max-width: 1258px) calc((100vw - 3.68rem) * 2 / 3), 800px" src="https://kotaku.com/app/uploads/2026/05/bafkreig4oxwkkgy2ozoruyrmqfeefge7hxamf3qd77vgy5jjoodbkhgtha.jpg" srcset="https://kotaku.com/app/uploads/2026/05/bafkreig4oxwkkgy2ozoruyrmqfeefge7hxamf3qd77vgy5jjoodbkhgtha.jpg 1920w, https://kotaku.com/app/uploads/2026/05/bafkreig4oxwkkgy2ozoruyrmqfeefge7hxamf3qd77vgy5jjoodbkhgtha-336x189.jpg 336w, https://kotaku.com/app/uploads/2026/05/bafkreig4oxwkkgy2ozoruyrmqfeefge7hxamf3qd77vgy5jjoodbkhgtha-1280x720.jpg 1280w, https://kotaku.com/app/uploads/2026/05/bafkreig4oxwkkgy2ozoruyrmqfeefge7hxamf3qd77vgy5jjoodbkhgtha-768x432.jpg 768w, https://kotaku.com/app/uploads/2026/05/bafkreig4oxwkkgy2ozoruyrmqfeefge7hxamf3qd77vgy5jjoodbkhgtha-672x378.jpg 672w, https://kotaku.com/app/uploads/2026/05/bafkreig4oxwkkgy2ozoruyrmqfeefge7hxamf3qd77vgy5jjoodbkhgtha-960x540.jpg 960w, https://kotaku.com/app/uploads/2026/05/bafkreig4oxwkkgy2ozoruyrmqfeefge7hxamf3qd77vgy5jjoodbkhgtha-1600x900.jpg 1600w, https://kotaku.com/app/uploads/2026/05/bafkreig4oxwkkgy2ozoruyrmqfeefge7hxamf3qd77vgy5jjoodbkhgtha-1200x675.jpg 1200w"/><figcaption>© Housemarque / Kotaku</figcaption></figure>
+<p>Being a public-facing figure in the internet age means being constantly held to an irrational level of scrutiny, and fewer people know that better than those who work in the video game industry. Housemarque’s latest roguelike shooter, <a href="https://kotaku.com/saros-review-ps5-housemarque-returnal-sony-playstation-2000690119"><i>Saros</i></a>, came out earlier this year and was immediately the target of the <a href="https://kotaku.com/saros-arjun-ending-spoilers-relationship-explained-2000692965">culture war rage-bait misinformation cycle</a>. At the heart of that was a lot of hostile, often racist drivel directed at star Rahul Kohli, and while he was nominated for Best Performance at the Game Awards for his work as protagonist Arjun, it seems like the audience reaction to the game has shaken his desire to work in video games in the future.</p>
+<p>In an interview with <a href="https://www.polygon.com/saros-rahul-kohli-done-with-video-games-troy-baker-conversation/?taid=6b200925833b2c0001affbc2&amp;utm_campaign=trueanthem&amp;utm_medium=social&amp;utm_source=twitter"><i>Polygon</i></a>, Kohli spoke with fellow actor Troy Baker (<i>The Last of Us</i>) about working on video games, and how he enjoyed working on <i>Saros</i>’ mo-cap stage with Housemarque, but he said that, despite the good experience working on the game itself, post-launch reactions from the community have made him think twice.</p>
+<p>“What I’m about to say is I don’t know if it’s controversial, but I don’t like the community,” he said. “Sorry. I think it’s too much of a battleground. I think it’s unfortunately been hijacked. I think there’s a Venn diagram, like in TV and film there’s a little bit more forward-thinking, progressive [views]. Feels like whenever you put out a game, the audience already has knives out, and if you’re a minority or a woman, they’ve got chainsaws out. And like, it takes the fun out of it when you have to justify your existence. And here’s the thing: Here’s where I do differ from other people. The first thing someone’s gonna say is they’re gonna say ‘We don’t make art for them. You make it for yourself. You don’t make it for the audience.’ I don’t. I make it for the audience. I’ve always wanted to make things to entertain people. So, if I don’t want the people, what am I here for?”</p>
+<figure><img alt="" src="https://i.ytimg.com/vi/j-xYiDZWHuE/hqdefault.jpg"/></figure>
+<figure><img src="https://kotaku.com/app/plugins/wp-rocket/assets/img/youtube.png"/></figure>
+<figure><div class="rw-embed-wrapper"><embed src="https://www.youtube.com/embed/j-xYiDZWHuE?feature=oembed" type="video/mp4"/></div></figure>
+<p>Baker responded by telling Kohli that <i>The Last of Us Part II</i>, which also had a <a href="https://kotaku.com/last-of-us-part-2-abby-laura-bailey-threats-grounded-1851222035">significant audience backlash</a> because it killed off his character Joel in the first two hours, helped him keep in mind that there’s a subset of the audience that you’ll never satisfy, and so it’s best to hone in on those who are, even if they’re detractors, engaging in good faith.</p>
+<p>“I don’t care about the ones that aren’t listening, right?” Baker said. “I care about the ones that are. And <i>Last of Us 2</i> taught me that. All the people that were like, ‘I won’t play it. I can’t. I can’t believe they did this. They went woke. They killed Joel. They would never do this,’ I was like, ‘Oh, you’re not the audience. I’m not even talking to you.’ It’s the people that are like, ‘Man, I’m really wrestling with this. I don’t know how I feel about it,’ well let’s lean in. And if I allow myself to fall in love with those people, then I can have a better relationship with them.”</p>
+<p>I really loved Kohli as Arjun and admired his ability to realize a character who was, by and large, <a href="https://kotaku.com/saros-theory-arjun-sebastian-romance-affair-cheating-2000700260">a piece of shit</a>, but having seen a lot of the nonsense <i>Saros</i> had chucked its way, I wouldn’t blame him for staying away. Still, I hope he takes Baker’s advice to heart and perseveres, understanding that there are bad actors in every space and even if you’re doing the work for the audience and not yourself, you don’t have to do it for those audience members who are the human equivalent of a venereal disease.</p>

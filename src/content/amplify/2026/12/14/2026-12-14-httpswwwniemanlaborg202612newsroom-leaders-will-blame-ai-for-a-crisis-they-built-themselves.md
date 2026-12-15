@@ -1,0 +1,27 @@
+---
+author: Nieman Lab
+cover_image: 'https://www.niemanlab.org/images/danielle-k-brown.jpg'
+date: '2026-12-14T19:08:02.176Z'
+dateFolder: 2026/12/14
+description: >-
+  "While AI ethics will be a legitimate critique, it will also be the most
+  comfortable distraction."
+isBasedOn: >-
+  https://www.niemanlab.org/2026/12/newsroom-leaders-will-blame-ai-for-a-crisis-they-built-themselves/
+link: >-
+  https://www.niemanlab.org/2026/12/newsroom-leaders-will-blame-ai-for-a-crisis-they-built-themselves/
+slug: >-
+  2026-12-14-httpswwwniemanlaborg202612newsroom-leaders-will-blame-ai-for-a-crisis-they-built-themselves
+tags:
+  - media
+  - journalism
+title: Newsroom leaders will blame AI for a crisis they built themselves
+---
+<p id="px-deck">“While AI ethics will be a legitimate critique, it will also be the most comfortable distraction.”</p>
+<aside> <figure id="px-portrait"> <img alt="Photo of Danielle K. Brown" id="px-portrait-img" src="https://www.niemanlab.org/images/danielle-k-brown.jpg"/><figcaption>Photo of Danielle K. Brown</figcaption> </figure> </aside>
+<p>In 2027, journalism’s leaders will point to AI as the leading cause of the crisis of connection, a crisis that began long before and was never fully addressed. Much of the talk about that change will center on the tech industry’s decisions (or lack thereof) to protect us from what those leaders describe as the biggest boogeyman we’ve ever known (since the last boogeyman, anyway). As AI changes web traffic patterns, audience appetites, and journalistic practice, next year AI’s villainy may rival Doctor Doom. (Well, maybe. It’s entirely possible Doctor Doom teams up with AI too. Only the trailers for <em>Avengers: Doomsday</em> are out at the time of my writing, so I guess here is my bonus Marvel 2026 prediction too.)</p>
+<p>While the journalism universe is still standing, newsroom owners and leaders will find it much easier to fault AI than admit they drove out many of the journalists who actually knew how to connect with the public in the ways that mattered most.</p>
+<p>In my forthcoming book with C. W. Anderson, <em>A History of Digital Journalism</em>, we discuss how the industry is treating AI like it’s an unprecedented existential threat. But we also point out that it coincides with the decades of almost identical panics the industry has had as tech advancements have molded our modern world. We never made it through any new wave of technological disruption unscathed, and this one is no different. AI is breaking journalism’s business models. The throughline is that the practice of journalism made it through, and it will continue to in 2027. Legacy newsrooms, however, might not.</p>
+<p>And we’ll blame that on AI, while we muddle through whether we should use it in a world that will increasingly and complicatedly make it difficult to avoid. And that’s the problem. The hyperfocus on that debate will be a catchy headline that makes it so much harder to see that the internal rot in journalism continues for other equally destructive reasons. The industry’s dwindling opportunities and financial precarity will be described as a consequence of LLMs, covering up a harsh reality. The disproportionate loss (fired or forced out) of journalists of color, like those at <a href="https://www.cjr.org/the_media_today/washington-post-diverse-coverage-layoffs-black-staffers-survey-color-funding.php">The Washington Post</a> and <a href="https://www.niemanlab.org/2025/10/nbc-and-cbs-cuts-hit-race-and-culture-verticals/">CBS</a>, affects audiences too. In our community-engaged research through the <a href="http://www.liftproj.com">LIFT Project</a>, we’ve seen how these losses drive trust and connection away as well. The <a href="https://www.thewrap.com/nbc-news-diversity-teams-underrepresented-stories-suffer/">retreat from vital DEI commitments</a> has undone efforts to create more representative narratives and inclusive products. And, all the while, journalism still desperately clings to extremely cliquish networks and awards-obsessed elitism.</p>
+<p>While AI ethics will be a legitimate critique, it will also be the most comfortable distraction. Meanwhile, the most vulnerable communities will raise the same concerns and complaints that they’ve been raising since AI’s infancy, since the digital tech world emerged, and since the dawn of legacy journalism. People will continue to mention journalists not being present or available in their communities. They’ll discuss how media framings undermine lived realities. They’ll accuse the news of pandering to elite interests while claiming to do democracy’s integrity work. And the lack of attention to what they are saying and experiencing will make even more communities vulnerable.</p>
+<p>In 2027, I hope newsroom leaders take note that no amount of AI guidelines, standards, or frantic panics will save them from irrelevance. They will keep losing ground with communities as long as they downsize and push out trusted local messengers. The outlets left standing to do that work won’t have an easy path forward. Sustainability means they’ll need to take risks, experiment with new products, build deeper community partnerships, and maybe even return to in-person, analog reporting to beat the machines. Support from philanthropy and communities won’t replace the commercial market that journalism has always relied on, and even that support will likely come with strings attached. But without generous investment in <em>those</em> newsrooms, the communities left behind will stay behind.</p>
