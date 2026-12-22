@@ -1,5 +1,5 @@
 module.exports = {
-  layout: "layouts/book.njk",
+  layout: "layouts/book-basic.njk",
   eleventyComputed: {
     book(data) {
       // @see https://www.11ty.dev/docs/data-computed/#declaring-your-dependencies
