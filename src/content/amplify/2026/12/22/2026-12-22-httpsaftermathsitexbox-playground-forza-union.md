@@ -1,0 +1,28 @@
+---
+author: Luke Plunkett
+cover_image: >-
+  https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/fh6-1-1080.webp
+date: '2026-12-22T14:36:24.690Z'
+dateFolder: 2026/12/22
+description: >-
+  'Legislation that should have been the key to open up our workplace organising
+  has instead been used to lock us out'
+isBasedOn: 'https://aftermath.site/xbox-playground-forza-union/'
+link: 'https://aftermath.site/xbox-playground-forza-union/'
+slug: 2026-12-22-httpsaftermathsitexbox-playground-forza-union
+tags:
+  - labor
+  - gaming
+title: >-
+  Xbox Accused Of Bringing In ‘Employer-Friendly Union’ At Forza Horizon Studio
+  Playground Games
+---
+<figure><picture> <source sizes="(max-width: 1023px) 90vw, 1200px" srcset="https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w320/format/webp/2026/12/fh6-1-1080.webp 320w, https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w640/format/webp/2026/12/fh6-1-1080.webp 600w, https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w960/format/webp/2026/12/fh6-1-1080.webp 960w, https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1280/format/webp/2026/12/fh6-1-1080.webp 1200w" type="image/webp"/> <img alt="Xbox Accused Of Bringing In ‘Employer-Friendly Union’ At Forza Horizon Studio Playground Games" sizes="(max-width: 1023px) 90vw, 1200px" src="https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w30/2026/12/fh6-1-1080.webp" srcset="https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w320/format/webp/2026/12/fh6-1-1080.webp 320w, https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w640/format/webp/2026/12/fh6-1-1080.webp 640w, https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w960/format/webp/2026/12/fh6-1-1080.webp 960w, https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1280/format/webp/2026/12/fh6-1-1080.webp 1280w"/> </picture></figure>
+<p>Playground Games, the Xbox-owned studio behind <em>Forza Horizon 6</em> (and the new <em>Fable)</em>, is at the centre of a workplace controversy after employees discovered management has, under the pretext of Britain’s new Employment Rights Act, made agreements with a union some workers say has been selected because it was more likely to favour ownership.</p>
+<p>The new Act has given unions across the country some <a href="https://www.gov.uk/government/publications/employment-rights-bill-factsheets/employment-rights-act-2025-overview?ref=aftermath.site"><u>fresh powers</u></a>, including the right for "independent trade unions to access workplaces, both physically and digitally, for the purposes of meeting, supporting, representing, recruiting, or organising workers, and facilitating collective bargaining".</p>
+<p>A key part of the act is the plural above: trade <em>unions </em>can access workplaces, meaning as many unions as there might exist in an industry or workplace--<a href="https://fabians.org.uk/one-voice/?ref=aftermath.site"><u>and in the UK there can often be more than one</u></a>--have the right to conduct their business.</p>
+<p>But according to both Playground workers and representatives of The Independent Workers of Great Britain (IWGB), those new rights are being ignored by the studio, which has allowed the tech and specialist union <a href="https://prospect.org.uk/about/who-are-prospect/?ref=aftermath.site"><u>Prospect </u></a>to enter its workplace and engage directly with employees (new powers that the ERA allows for), while denying the same access to the IWGB, a union that already counts 14% of Playground’s workers as members.</p>
+<figure><a href="https://novaramedia.com/2026/11/04/google-uk-signs-sweetheart-deal-with-employer-friendly-union/?ref=aftermath.site"><img alt="" src="https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/icon/apple-touch-icon-7122a4e9-56e3-40a3-a801-c0440e903f1c.png"/>Novara Media<img alt="" src="https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/thumbnail/2023-04-04T111932Z_971748920_MT1ZUMA000RWA1SW_RTRMADP_3_ZUMA-1200x630-7f6b8671-139f-48f3-b256-f66be3f43e17.jpg"/></a></figure>
+<p>As <a href="https://novaramedia.com/2026/11/04/google-uk-signs-sweetheart-deal-with-employer-friendly-union/?ref=aftermath.site"><u>Novara Media reported back in November</u></a>, Prospect previously faced criticism in the UK after securing a deal with Google to be allowed to enter negotiations with its workers while two <em>other </em>unions, both of which had much longer and wider-ranging histories with the company, have not. Harriet Williamson, author of that Novara story, explains:</p>
+<blockquote>[Other unions] are asking why Prospect, which has not engaged in member-led unionising activity at Google, was granted access so quickly and alleging that the Prospect deal was pre-planned because Prospect may be considered a “tamer” or more employer-friendly union.</blockquote>
+<p>Prospect is now facing the same allegations in the video game sector. “The last few years have laid bare the extent of the games sector’s hostility to unions that represent workers’ interests", Jordan Garland, Secretary of the IWGB Game Workers Branch, told Aftermath. "Wilful misinterpretation of the Employment Rights Act in collaboration with Prospect is just the latest tactic being seized on by Microsoft and other major studios to obstruct workers trying to organise."</p>
