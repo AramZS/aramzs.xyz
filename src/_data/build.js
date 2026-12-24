@@ -4,6 +4,6 @@ module.exports = {
 	timestamp: new Date(),
 	bookwyrm: {
 		username: "aramzs",
-		instance: "bookwyrm.tilde.zone",
+		instance: "ramblingreaders.org",
 	},
 };
