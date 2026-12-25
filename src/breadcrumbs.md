@@ -12,8 +12,8 @@ Below is a non-exhaustive list of all the breadcrumb hierarchy that I have stuff
 ~/about/elsewhere
 ~/about/uses
 ~/about/now
-~/books
-~/books/unread
+~/bookshelf
+~/bookshelf/unread
 ~/projects -> ~/writing/projects
 ~/links -> ~/collections/blogroll
 ~/writing
